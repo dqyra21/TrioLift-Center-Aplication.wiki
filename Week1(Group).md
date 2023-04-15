@@ -10,4 +10,4 @@ Decisions Made:The leader of group is Dejvi Qyra.
 Tasks Assigned: Each participant should find an interesting project topic to discuss 
 in the next meeting about the topic we will develop.
 Time, Place, and Agenda for Next Meeting:Next meeting will be helt at cafeteria at 
-the same hour at date 16/03/2023
+the same hour at date 16/03/2023.
