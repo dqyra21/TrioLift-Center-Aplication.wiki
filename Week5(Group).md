@@ -9,7 +9,7 @@ diagrams and activity diagrams).
 Decisions Made: State diagrams, activity diagrams and UML diagrams will be 
 completed by the next meeting.
 Tasks Assigned: While there are 6 of us and we have three tasks to complete, we 
-decided to work in groups of two, dividing the work: Dajvi-Erisa will work with 
+decided to work in groups of two, dividing the work: Dejvi-Erisa will work with 
 state diagrams, Juna Findiku-Brunilda Kruci will work with UML diagrams. 
 Lumturim Nela-Albion Biba will work with activity diagrams.
 Time, Place, and Agenda for Next Meeting:Next meeting will be helt at cafeteria at 
