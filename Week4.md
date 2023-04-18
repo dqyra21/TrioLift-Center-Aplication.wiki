@@ -1,1 +1,0 @@
-At this point, the task assigned to me is to complete the executive summary and product and service description in accordance with the project we are carrying out.Also, as the leader of the group, I influenced the division of tasks for the other members of the group.
