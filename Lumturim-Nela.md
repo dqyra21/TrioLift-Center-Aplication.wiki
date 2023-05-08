@@ -5,7 +5,7 @@ Security requirements .After some research with my friend about law and rules in
 # Week5
 At this week we have to make Activity diagrams for our app so we seperated the job  into small task with our college based in what we have discused ine previous meeting . I made two of the diagrams Main Activity Diagram and Purchase payment method .
 
-#week 6 
+# week6 https://github.com/dqyra21/TrioLift-Center-Aplication/wiki/_new
 I upload two more Activity Diagrams so the diagrams are now done regarding to instructins of proffesor .
 
 
