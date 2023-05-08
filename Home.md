@@ -18,6 +18,15 @@ Team Name:Double Vision Date of Meeting: 30/03/2023 Start Time: 11:15 End Time: 
 # Week5(Group)
 Team Name:Double Vision Date of Meeting: 13/04/2023 Start Time: 11:15 End Time: 11:45 Meeting Location: Cafeteria Moderator: Dejvi Qyra Recorder: Albion Biba Other Members Present: Dejvi Qyra,Erisa Kopaci,Brunilda Kruci,Juna Findiku,Lumturim Nela,Albion Biba. Members Absent: - Topics Discussed: At this point we will work with diagrams(UML diagrams,state diagrams and activity diagrams). Decisions Made: State diagrams, activity diagrams and UML diagrams will be completed by the next meeting. Tasks Assigned: While there are 6 of us and we have three tasks to complete, we decided to work in groups of two, dividing the work: Dejvi-Erisa will work with state diagrams, Juna Findiku-Brunilda Kruci will work with UML diagrams. Lumturim Nela-Albion Biba will work with activity diagrams. Time, Place, and Agenda for Next Meeting:Next meeting will be helt at cafeteria at the same hour at date 20/04/2023.
 
+# Week6(Group)
+Team Name:Double Vision 	Date of Meeting:04/05/2023Start Time: 11:20       End Time: 11:45           Meeting Location: Cafeteria
+Moderator:	Dejvi Qyra	Recorder:	Juna Findiku
+Other Members Present:	Dejvi Qyra,Erisa Kopaci,Brunilda Kruci,Juna Findiku,Lumturim Nela,Albion Biba.
+Members Absent:		-
+Topics Discussed: At this stage of the project, the work done so far was reviewed, and the changes that will be made according to the professor's advice were discussed.
+Decisions Made: Changes will be made in the construction of the diagrams and in the part of the requirements to fulfill the professor's advice.
+Tasks Assigned: Each participant will make changes according to the points he worked on during the project.
+Time, Place, and Agenda for Next Meeting:Next meeting will be helt at cafeteria at the same hour at date 11/05/2023.
 
 
 
