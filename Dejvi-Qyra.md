@@ -16,4 +16,4 @@ At this point, the task assigned to me is to complete the executive summary and 
 At this point we are assigned to work with state diagrams and since we were divided into groups of two to work, the participant who is cooperating with me is Erisa Kopaci and together we are working with state diagrams. I have worked with state diagrams for the teacher, transaction and form. Also as a group leader, I did the division of tasks according to group members.
 
 # Week6
-
+At this stage of the project, my personal task was to review the diagrams that I have built up to this stage and to make the change according to the advice after the discussion with the professor.
