@@ -17,3 +17,6 @@ At this point we are assigned to work with state diagrams and since we were divi
 
 # Week6
 At this stage of the project, my personal task was to review the diagrams that I have built up to this stage and to make the change according to the advice after the discussion with the professor.
+
+# Week7
+In this phase of the project, I did a review of all the work done by the members of the group, and we collaborated on the completion of chapter 3, which was related to requirements, and specifically on section 3.1, where I collaborated with Erisa Kopaci on the requirements part.
