@@ -6,3 +6,6 @@ My tasks for this week included the creation of use cases for the actor-student 
 
 # Week6
 During this week ,I have focused on the re-examination of the use case diagrams.We have made the necessary changes which we have discussed with professor during our last meeting.Also i have worked on the user scenarios for the first user (teacher) related to the specific requirements.We have also worked on the use case tables where we have explained those in detail.
+
+# Week7
+During this week,I have finished NON-FUNCTIONAL REQUIREMENTS section.I have defined the efficiency of the system including performance requirements and space requirements.Also I have defined  Dependency and Security requirements of the system related our web-app.
