@@ -28,5 +28,16 @@ Decisions Made: Changes will be made in the construction of the diagrams and in 
 Tasks Assigned: Each participant will make changes according to the points he worked on during the project.
 Time, Place, and Agenda for Next Meeting:Next meeting will be helt at cafeteria at the same hour at date 11/05/2023.
 
+# Week7(Group)
+MEETING REPORT
+Team Name: Double Vision Date of Meeting: 11 /05/2023 Start Time: 12:15 End Time: 11:40 Meeting Location: Library
+Moderator: Dejvi Qyra Recorder: Erisa Kopaci  Other Members Present: Dejvi Qyra,Erisa Kopaci,Brunilda Kruci,Juna 
+Findiku,Lumturim Nela,Albion Biba.Members Absent: - Topics Discussed: After we have worked with the diagrams, we will have to 
+complete the work with requirements as a whole and we will work with functional and non-functional requirements, as well as a review 
+of the work done so far on the project.Decisions Made: Work will be done on chapter three, which is related to the 
+requirements of the project, and the work done so far will be reviewed.Tasks Assigned: Each participant should work on its requirements 
+of project and chapter 3 with the requirements section will be completed.Time, Place, and Agenda for Next Meeting:Next meeting will be helt 
+at cafeteria at the same hour at date 18/05/2023.
+
 
 
