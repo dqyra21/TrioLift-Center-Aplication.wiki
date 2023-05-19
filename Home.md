@@ -40,4 +40,12 @@ of project and chapter 3 with the requirements section will be completed.Time, P
 at cafeteria at the same hour at date 18/05/2023.
 
 
-
+# Week8(Group)
+MEETING REPORT
+Team Name: Double Vision Date of Meeting: 18 /05/2023 Start Time: 11:40 End Time: 12:45 Meeting Location: Library
+Moderator: Dejvi Qyra Recorder: Lumturim Nela Other Members Present: Dejvi Qyra,Erisa Kopaci,Brunilda Kruci,Juna 
+Findiku,Lumturim Nela,Albion Biba. Members Absent: - Topics Discussed: The topic discussed for this week is the continuation of the 
+work with UML diagrams, exactly with sequence diagrams, class and  communication. Also, there will be a re-check of all the work done so far to 
+determine the relevance of the processed information. Decisions Made: Class diagram, sequence diagram and collaboration diagram will 
+be completed within the next meeting and the work will be done by dividing into  three sub-groups. Dejvi Qyra-Erisa Kopaci, Juna Findiku-Brunilda Kruci, Lumturim Nela-Albion Biba Tasks Assigned: The development of the work will be done by dividing into three sub-groups: Dejv Qyra and Erisa Kopaci will work with collaboration diagram,  Lumturim Nela and Albion Biba will work with sequence diagram while Brunilda  Kruci and Juna Findiku will work with class diagram. Time, Place, and Agenda for Next Meeting:Next meeting will be helt at cafeteria at 
+the same hour at date 25/05/2023
