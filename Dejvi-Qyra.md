@@ -20,3 +20,6 @@ At this stage of the project, my personal task was to review the diagrams that I
 
 # Week7
 In this phase of the project, I did a review of all the work done by the members of the group, and we collaborated on the completion of chapter 3, which was related to requirements, and specifically on section 3.1, where I collaborated with Erisa Kopaci on the requirements part.
+
+# Week8
+In this phase of the project, my task as a leader was the division and organization of the work, as well as a review of all the work done so far by the group. Also, together with Erisa Kopaci, we worked with the collaboration diagram for the project to complete the UML part of the project.
