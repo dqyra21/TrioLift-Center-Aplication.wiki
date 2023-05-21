@@ -1,13 +1,11 @@
 # Week4
-For the week 4 we seperated work in different task.My task was about completing 3 of requirements : "legislative requiremets , Accounting requirements & 
-Security requirements .After some research with my friend about law and rules in Albania we prepare the documentation according to our App.
+During the fourth week, our team divided the workload into different tasks, and I was assigned the responsibility of fulfilling three specific requirements: legislative requirements, accounting requirements, and security requirements. To accomplish this, I collaborated with a friend and conducted thorough research on the laws and regulations applicable in Albania. Based on our findings, we prepared comprehensive documentation tailored to our app's needs.
 
 # Week5
-At this week we have to make Activity diagrams for our app so we seperated the job  into small task with our college based in what we have discused ine previous meeting . I made two of the diagrams Main Activity Diagram and Purchase payment method .
-
-# week6 https://github.com/dqyra21/TrioLift-Center-Aplication/wiki/_new
-I upload two more Activity Diagrams so the diagrams are now done regarding to instructins of proffesor .
-
+This week, our focus was on creating activity diagrams for our app. To effectively manage the task, we divided the work among ourselves, taking into consideration the discussions we had in our previous meetings. I took the responsibility of designing activity diagrams. By collaborating with my colleague, we ensured that these diagrams accurately represented the flow and functionality of our app's main activities and the process of handling purchase payments. rephrase
+# week6 
+I successfully completed additional activity diagrams as per the instructions provided by the professor. These diagrams have been carefully crafted to meet the required standards. By following the professor's guidance, I ensured that the diagrams accurately depict the various activities and processes within our app.
+# week 7
 
 
 
