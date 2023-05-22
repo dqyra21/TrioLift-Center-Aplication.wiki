@@ -9,3 +9,6 @@ During this week ,I have focused on the re-examination of the use case diagrams.
 
 # Week7
 During this week,I have finished NON-FUNCTIONAL REQUIREMENTS section.I have defined the efficiency of the system including performance requirements and space requirements.Also I have defined  Dependency and Security requirements of the system related our web-app.
+
+# Week8
+My tasks for this week was to create the UML class diagram for the teacher actor,firstly i have made some researches related to class diagrams in accordance with our project requirements ,then i have built the necessary classes,entity,interfaces to make it functional. I have made also the relationships between them to complete the class diagram.
