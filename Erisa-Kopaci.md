@@ -12,3 +12,6 @@ This week was more about a checking and making sure that we have done right our 
 
 # Week7
 The topic that i have to work with this week was 3.1 named functional requirements . On week 3 I had started them , but now that the requirements are more specified i rechecked and added some new functional requirements . Some of them were bout students , some about teachers, some about managers and some that includes all of them together.
+
+# Week8
+This week i stufied the diagrams that we have as a group . I also worked a bit more with adding some new functional requirements and organazing them in a better way , so all of the funcionalities of our app connectiong with the center are covered . I have aadded 20 more than before .
