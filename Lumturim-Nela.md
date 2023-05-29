@@ -10,6 +10,8 @@ In week 7, we embarked on a new phase of our project, which involved breaking do
 # week 8 
 During this week, our primary focus was on developing sequence diagrams for our app. To ensure efficient task management, we divided the workload among ourselves, taking into account the discussions held in our previous meetings. I took the responsibility of designing the sequence diagram, while collaborating closely with my colleague. Together, we ensured that these diagrams accurately captured the flow and functionality of our app, providing a clear representation of its operations
 
+# week 9 
+
 
 
 
