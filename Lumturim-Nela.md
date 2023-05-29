@@ -12,6 +12,7 @@ During this week, our primary focus was on developing sequence diagrams for our 
 
 # week 9 
 
+During this phase of the project, my focus was on revising the diagrams to meet the project requirements. After discussing with the professor, I made necessary changes to the Sequence diagrams, ensuring they align with the updated requirements. Additionally, I conducted a comprehensive review of the entire project to monitor the progress and assess the fulfillment of specific objectives.
 
 
 
