@@ -25,4 +25,4 @@ In this phase of the project, I did a review of all the work done by the members
 In this phase of the project, my task as a leader was the division and organization of the work, as well as a review of all the work done so far by the group. Also, together with Erisa Kopaci, we worked with the collaboration diagram for the project to complete the UML part of the project.
 
 # Week9
-In this phase of the project, I worked on the revision of the diagrams worked to fulfill the requirements of the project after the discussion with the professor, I worked on the communication diagrams, repairing and adapting them according to the requirements.
+In this phase of the project, I worked on the revision of the diagrams worked to fulfill the requirements of the project after the discussion with the professor, I worked on the communication diagrams, repairing and adapting them according to the requirements.I also did a review of the project to control the fulfillment of certain objectives.
