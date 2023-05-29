@@ -49,3 +49,9 @@ work with UML diagrams, exactly with sequence diagrams, class and  communication
 determine the relevance of the processed information. Decisions Made: Class diagram, sequence diagram and collaboration diagram will 
 be completed within the next meeting and the work will be done by dividing into  three sub-groups. Dejvi Qyra-Erisa Kopaci, Juna Findiku-Brunilda Kruci, Lumturim Nela-Albion Biba Tasks Assigned: The development of the work will be done by dividing into three sub-groups: Dejv Qyra and Erisa Kopaci will work with collaboration diagram,  Lumturim Nela and Albion Biba will work with sequence diagram while Brunilda  Kruci and Juna Findiku will work with class diagram. Time, Place, and Agenda for Next Meeting:Next meeting will be helt at cafeteria at 
 the same hour at date 25/05/2023
+
+
+# Week9(Group)
+MEETING REPORT
+Team Name:Double Vision Date of Meeting: 25/05/2023  Start Time: 11:20 End Time: 11:45 Meeting Location: CafeteriaModerator: Dejvi Qyra Recorder: Erisa Kopaci Other Members Present: Dejvi Qyra,Erisa Kopaci,Brunilda Kruci,Juna Findiku,Lumturim Nela,Albion Biba. Members Absent: -
+Topics Discussed: Discussion and review about the diagrams worked on the  project.Decisions Made: Review and adjustment of the UML diagrams worked up to this stage to meet the requirements according to the project's requirements.Tasks Assigned: Each of the participants of the project divided into two groups: Dejvi Qyra-Erisa Kopaci, Juna Findiku-Brunilda Kruci, Lumturim Nela-Albion Biba will work on revisions of UML diagrams according to the work they have done with different types of diagrams,and changes will be made according to the work done to fulfill the requirements according to the details of the project.Time, Place, and Agenda for Next Meeting:Next meeting will be helt at cafeteria at the same hour at date 30/05/2023
