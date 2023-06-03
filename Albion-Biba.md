@@ -21,3 +21,5 @@ During week 7, we entered a new project phase that involved dividing the work in
 # Week8
 
 Throughout this week, our main priority was to create sequence diagrams for our app. To optimize task management, we allocated the workload based on previous meeting discussions. I assumed the responsibility of designing the sequence diagram while closely collaborating with my colleague. Together, we ensured that these diagrams precisely depicted the flow and functionality of our app, offering a clear representation of its operations.
+
+# Week 9 
