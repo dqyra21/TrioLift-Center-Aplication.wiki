@@ -23,3 +23,9 @@ During week 7, we entered a new project phase that involved dividing the work in
 Throughout this week, our main priority was to create sequence diagrams for our app. To optimize task management, we allocated the workload based on previous meeting discussions. I assumed the responsibility of designing the sequence diagram while closely collaborating with my colleague. Together, we ensured that these diagrams precisely depicted the flow and functionality of our app, offering a clear representation of its operations.
 
 # Week 9 
+
+During this phase of the project, my main focus was on revising the diagrams to meet the project requirements. Following discussions with the professor, I identified necessary changes that needed to be made to the Sequence diagrams, ensuring they aligned with the updated requirements. In addition to that, I undertook a thorough review of the entire project to monitor progress and assess the fulfillment of specific objectives. This review process allowed me to gauge the overall status of the project and ensure that it was on track.
+
+# week 10 
+
+Throughout the week, our main objective was to concentrate on the Design Patterns for our application. In order to effectively manage tasks, we distributed the workload among team members, considering the discussions we had in our previous meetings. My specific role was to design the Patterns, and I worked closely with my colleague to accomplish this. Together, we made sure that these Patterns precisely depicted the flow and functionality of our app, presenting a clear representation of how it operates.
