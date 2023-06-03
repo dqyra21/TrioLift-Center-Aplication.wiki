@@ -26,3 +26,8 @@ In this phase of the project, my task as a leader was the division and organizat
 
 # Week9
 In this phase of the project, I worked on the revision of the diagrams worked to fulfill the requirements of the project after the discussion with the professor, I worked on the communication diagrams, repairing and adapting them according to the requirements.I also did a review of the project to control the fulfillment of certain objectives.
+
+# Week10
+In this phase of the project, in addition to the division of work, I will deal with the arrangement of the documentation as well as the creation of the Data Flow Diagram (DFD).In addition to these, I also deal with the division of tasks for each member of the project, controlling everyone's work and setting the tasks in the right order.
+
+
