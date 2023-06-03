@@ -14,6 +14,10 @@ During this week, our primary focus was on developing sequence diagrams for our 
 
 During this phase of the project, my focus was on revising the diagrams to meet the project requirements. After discussing with the professor, I made necessary changes to the Sequence diagrams, ensuring they align with the updated requirements. Additionally, I conducted a comprehensive review of the entire project to monitor the progress and assess the fulfillment of specific objectives.
 
+# week 10 
+
+Last week, our primary focus was on the Design Patterns for our application. To ensure efficient task management, we divided the workload among team members, taking into account the discussions held in our previous meetings. My specific responsibility was to design the Patterns, and I collaborated closely with my colleague to achieve this goal. Together, we ensured that these Patterns accurately captured the flow and functionality of our app, providing a clear representation of its operations. Additionally, we thoroughly reviewed everything from the beginning to ensure that the complete documentation was ready for submission.
+
 
 
 
