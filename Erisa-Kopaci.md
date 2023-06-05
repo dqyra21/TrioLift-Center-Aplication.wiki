@@ -15,3 +15,6 @@ The topic that i have to work with this week was 3.1 named functional requiremen
 
 # Week8
 This week i stufied the diagrams that we have as a group . I also worked a bit more with adding some new functional requirements and organazing them in a better way , so all of the funcionalities of our app connectiong with the center are covered . I have aadded 20 more than before .
+
+# Week9
+As the last week of our project i controlled every part that was in my duty : functional requirements, BPMN diagrams, domain requirements and state diagrams . I created 2 detailed BPMN diagrams : one is for relation between student and teacher and one about teacher and center .
